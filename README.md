@@ -1,8 +1,9 @@
 # Rick Glenn
 
-Staff Rust protocol engineer working on post-quantum cryptography: what breaks, what it breaks in production systems, and how live networks migrate before it does.
+Cryptographer, mathematician, and software engineer working on post-quantum cryptography and agentic systems: what breaks, what it breaks in production systems, and how live networks migrate before it does.
 
-Technical co-founder of Dytallix, a post-quantum Layer 1 I solo-built in Rust (ML-DSA signatures, FIPS 204). Mainnet is in pre-launch simulation.
+Technical co-founder of Dytallix, an open source post-quantum Layer 1 I solo-built in Rust (ML-DSA signatures, FIPS 204), now in pre-launch simulation for mainnet.
+Open to contributions, technical chats, and collaboration.
 
 ## What I am building
 
