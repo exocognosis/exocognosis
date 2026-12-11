@@ -10,6 +10,7 @@ Open to contributions, technical chats, and collaboration.
 - [Dytallix](https://github.com/exocognosis/dytallix): post-quantum Layer 1 blockchain, solo-built in Rust.
 - [Aegis-PQC](https://github.com/exocognosis/aegis-pqc): finds quantum-vulnerable cryptography in a codebase and migrates it to hybrid ML-KEM / ML-DSA, with a signed attestation for every change.
 - [PQC Topology](https://github.com/exocognosis/PQC-topology): a graph model of harvest-now-decrypt-later exposure, for planning a post-quantum migration.
+- [Certification Towers](https://github.com/exocognosis/certification-towers): one standard ML-DSA (FIPS 204) signature per proof-of-stake checkpoint, signed by a committee inside an MPC, with every validator vote still accountable.
 - [pqsub](https://github.com/exocognosis/pqsub): ML-DSA-65 delegation grants that put provable limits on what an AI agent may do.
 
 ## Proof, not claims
